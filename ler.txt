@@ -1,0 +1,42 @@
+# ler.txt.py
+
+# Abrindo o arquivo com open()
+arquivo = open("loremipsum.txt", "r", encoding="utf-8")
+
+# Lendo todo o conteúdo
+conteudo = arquivo.read()
+
+# Imprimindo todo o conteúdo
+print("Conteúdo completo do arquivo:\n")
+print(conteudo)
+
+# Fechando o arquivo
+arquivo.close()
+
+
+# Abrindo novamente para ler a primeira linha
+arquivo = open("loremipsum.txt", "r", encoding="utf-8")
+
+print("\nPrimeira linha do arquivo:\n")
+print(arquivo.readline())
+
+# Fechando o arquivo
+arquivo.close()
+
+
+# Abrindo novamente para ler os 3 primeiros caracteres
+arquivo = open("loremipsum.txt", "r", encoding="utf-8")
+
+print("\nTrês primeiros caracteres do arquivo:\n")
+print(arquivo.read(3))
+
+# Fechando o arquivo
+arquivo.close()
+
+
+# Utilizando a instrução with
+print("\nLeitura utilizando WITH:\n")
+
+with open("loremipsum.txt", "r", encoding="utf-8") as arquivo:
+    conteudo_with = arquivo.read()
+    print(conteudo_with)

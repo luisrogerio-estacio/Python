@@ -1,0 +1,21 @@
+# escrever.txt.py
+
+# Abrindo/criando o arquivo texto.txt
+arquivo = open("texto.txt", "w", encoding="utf-8")
+
+# Criando a lista
+texto = list()
+
+# Adicionando frases na lista
+texto.append("Python é uma linguagem de programação muito utilizada.\n")
+texto.append("Este arquivo foi criado através de um script Python.\n")
+texto.append("Manipulação de arquivos é um recurso importante.\n")
+texto.append("O VS Code facilita a execução dos scripts.\n")
+
+# Escrevendo o conteúdo da lista no arquivo
+arquivo.writelines(texto)
+
+# Fechando o arquivo
+arquivo.close()
+
+print("Arquivo texto.txt criado com sucesso!")
